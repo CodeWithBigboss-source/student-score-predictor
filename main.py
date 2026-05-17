@@ -2,8 +2,8 @@ import pandas as pd
 from sklearn.linear_model import LinearRegression
 
 data = {
-    "Hours": [1, 2, 3, 4, 5],
-    "Scores": [20, 40, 50, 70, 90]
+    "Hours": [1, 2, 3, 4, 5, 6, 7, 8],
+    "Scores": [20, 35, 50, 65, 70, 80, 90, 95]
 }
 
 df = pd.DataFrame(data)
